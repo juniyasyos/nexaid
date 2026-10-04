@@ -50,7 +50,18 @@ class EditAccessProfile extends EditRecord
     protected function mutateFormDataBeforeFill(array $data): array
     {
         // Populate the app_roles form state from the database
-        $data['app_roles'] = $this->record->roles->pluck('id', 'application_id')->toArray();
+        $assignedRoles = $this->record->roles->pluck('id', 'application_id')->toArray();
+
+        $appRoles = [];
+        $apps = \App\Domain\Iam\Models\Application::with('roles')->get();
+        foreach ($apps as $app) {
+            if ($app->roles->isEmpty()) {
+                continue;
+            }
+            $appRoles[$app->id] = $assignedRoles[$app->id] ?? 'none';
+        }
+
+        $data['app_roles'] = $appRoles;
 
         return $data;
     }
@@ -61,7 +72,8 @@ class EditAccessProfile extends EditRecord
 
         // app_roles is keyed by application_id → role_id; flatten to plain list.
         $this->tempRoleIds = array_values(array_unique(array_filter(
-            is_array($roleIds) ? array_values($roleIds) : []
+            is_array($roleIds) ? array_values($roleIds) : [],
+            fn ($id) => is_numeric($id) && (int) $id > 0
         )));
 
         unset($data['roles'], $data['role_ids'], $data['app_roles']);
@@ -71,9 +83,7 @@ class EditAccessProfile extends EditRecord
 
     protected function afterSave(): void
     {
-        if (! empty($this->tempRoleIds)) {
-            $this->record->roles()->sync($this->tempRoleIds);
-        }
+        $this->record->roles()->sync($this->tempRoleIds);
 
         // Clear cache for all users who have this access profile
         // so their roles_by_app is refreshed immediately.

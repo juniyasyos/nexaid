@@ -152,11 +152,20 @@ class AccessProfileForm
                 continue;
             }
 
+            $options = ['none' => 'None'] + $app->roles->pluck('name', 'id')->toArray();
+
             $fields[] = ToggleButtons::make("app_roles.{$app->id}")
                 ->label($app->name)
-                ->options($app->roles->pluck('name', 'id')->toArray())
+                ->options($options)
+                ->colors([
+                    'none' => 'gray',
+                ])
+                ->icons([
+                    'none' => 'heroicon-m-minus-circle',
+                ])
+                ->default('none')
                 ->inline()
-                ->helperText('Pilih maksimal satu role untuk aplikasi ini.');
+                ->helperText('Pilih satu role untuk aplikasi ini, atau pilih "None" jika tanpa role.');
         }
 
         return $fields;

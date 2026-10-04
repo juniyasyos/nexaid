@@ -20,7 +20,8 @@ class CreateAccessProfile extends CreateRecord
 
         // app_roles is keyed by application_id → role_id; flatten to plain list.
         $this->tempRoleIds = array_values(array_unique(array_filter(
-            is_array($roleIds) ? array_values($roleIds) : []
+            is_array($roleIds) ? array_values($roleIds) : [],
+            fn ($id) => is_numeric($id) && (int) $id > 0
         )));
 
         unset($data['roles'], $data['role_ids'], $data['app_roles']);
