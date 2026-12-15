@@ -28,7 +28,7 @@ class SimplePlanSeeder extends Seeder
                     'http://127.0.0.1:7400',
                 ],
                 'callback_url' => 'http://127.0.0.1:7400/api/v1/auth/sso/callback',
-                'backchannel_url' => 'http://127.0.0.1:7400',
+                'backchannel_url' => env('SIMPLE_PLAN_BACKCHANNEL_URL', 'http://web:7400'),
                 'secret' => 'simple_plan_secret_key',
                 'logo_url' => null,
                 'token_expiry' => 3600,
@@ -102,6 +102,7 @@ class SimplePlanSeeder extends Seeder
                 UserApplicationRole::firstOrCreate([
                     'user_id' => $admin->id,
                     'role_id' => $superAdminRole->id,
+                    'application_id' => $app->id,
                 ]);
 
                 $this->command->info("Assigned 'super-admin' role for 'simple-plan' to user {$admin->nip} ({$admin->name}).");
