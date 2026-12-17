@@ -1,0 +1,334 @@
+Nama,Jabatan,Unit,Role,NIP,Password
+NINDA PUSPITASARI,Kasir,Kasir,user,0421.00002,rsch1234
+ARIFIN EFENDI,Security,Security,user,0421.00005,rsch1234
+DINDA SEPTIYANI PRIBADI,Kasir,Kasir,user,0621.00011,rsch1234
+RAHMAT RIYANTO,Security,Security,user,0621.00016,rsch1234
+MOCHAMAD RONI,Security,Security,user,0621.00015,rsch1234
+IRMA WATININGSIH,Kasir,Kasir,user,0621.00017,rsch1234
+WIRA RIRIS SORAYA,Pendaftaran - TPP,TPP,user,0621.00019,rsch1234
+ROSIFATUL FIKRIYA,Pemasaran,Pemasaran,user,0621.00021,rsch1234
+BAYU WIDYA PAMUJI,Kebersihan - Transporter,Kebesihan,user,0621.00022,rsch1234
+"Evi Nadia Fitriyanti, S.ST",Pendaftaran - TPP,TPP,user,0921.00029,rsch1234
+ISMAIL MARZUKI,Kersihan OK Kamar Operasi,Kebersihan OK Kamar Operasi,user,0921.00030,rsch1234
+BELLA AUDINA,Kasir,Kasir,user,1221.00048,rsch1234
+SEPTI ANGGRAENI,Kasir,Kasir,user,0122.00044,rsch1234
+ACHMAD HANIB MUHLIS,Koordinator Kebersihan,Kebersihan,user,0122.00047,rsch1234
+FISTA ARIN SAPUTRI,Gizi,Gizi,user,0122.00035,rsch1234
+DESY MARGI SHINTANI,Informasi dan Komplain - Customer Service,Informasi dan Komplain,user,0122.00037,rsch1234
+DANESWARA PRADWIENESTI,Pendaftaran - TPP,TPP,user,0122.00036,rsch1234
+SUHARTONO,Koordinator Security,Security,user,0220.02202,rsch1234
+MOCH. JAILANI,Security,Security,user,0222.00055,rsch1234
+HADI WIJAYA,Security,Security,user,0222.00052,rsch1234
+M. HAFID MAULIDI,Kebersihan - Transporter,Kebesihan,user,0222.00054,rsch1234
+TEDY RACHMAD PERMADI,Koordinator Laundry,Laundry,user,0222.00060,rsch1234
+CHRISTIN DWI NOVITASARI,Kasir,Kasir,user,32.200.065,rsch1234
+BELLA KURNIA CRISTA,Security,Security,user,0422.00067,rsch1234
+ANITA PRATIWI,Informasi dan Komplain,Informasi dan Komplain,user,1022.00075,rsch1234
+HOFIFAH NURIAH KOMALASARI,Pendaftaran - TPP,TPP,user,1122.00077,rsch1234
+OKTI AULIYA HAPSARI,Pendaftaran - TPP,TPP,user,0623.00086,rsch1234
+PUTRI DWI WULANDARI,Kasir,Kasir,user,0823.00087,rsch1234
+VINDA VITRIANI,Kasir,Kasir,user,0823.00088,rsch1234
+RISKI ADI PUTRA,Security,Security,user,0224.00096,rsch1234
+SITI RUMANITTA,Pendaftaran - TPP,TPP,user,0424.00101,rsch1234
+ARIFIN NUR HIDAYAT,Koordinator Kebersihan,Kebersihan,user,72.400.105,rsch1234
+GESTI HOLILA,Security,Security,user,1024.00109,rsch1234
+M. Edi Kuswayanto,CSSD,CSSD,user,1017.02156,rsch1234
+Ageng Supriadi,Ka. Unit Umum RT,Umum RT,koordinator-sarpras,0816.02139,rsch1234
+Susilowati,Umum RT,Umum RT,petugas-sarpras,0911.02095,rsch1234
+Nanang Wulid,Umum RT,Umum RT,petugas-sarpras,0215.02117,rsch1234
+Abdul Wahab,Koordinator Keamanan & Transportasi,Umum RT,petugas-sarpras,0520.02223,rsch1234
+Afandi,Umum RT,Umum RT,petugas-sarpras,0112.02234,rsch1234
+Andhika Sandhi,Akupuntur,Akupuntur,petugas-sarpras,0122.02233,rsch1234
+"Yuliantri Selvi Anugrahni, Amd. Kes",Umum RT - IPSRS,IPSRS,koordinator-sarpras,0222.01241,rsch1234
+"Firdha Aura Alvareza, Amd.Kes",Sanitarian,Sanitarian,koordinator-sarpras,0124.02277,rsch1234
+Didit Purwanto,Umum RT,Umum RT,petugas-sarpras,0624.02246,rsch1234
+Ali Ridho Arifi,Umum RT - IPSRS,IPSRS,petugas-sarpras,0416.02134,rsch1234
+M. Imron,Umum RT - IPSRS,IPSRS,petugas-sarpras,0220.02199,rsch1234
+Angga Prahanian Syah,Umum RT - IPSRS,IPSRS,petugas-sarpras,0120.02213,rsch1234
+"Brigitta Bika Indiati, S.KM",Ka. Unit Kepegawaian dan Diklat,Kepegawaian dan Diklat,user,0613.02097,rsch1234
+"Etty Rochayati, SE",Kepegawaian,Kepegawaian dan Diklat,user,0113.02099,rsch1234
+"Eka Meidawati, Amd",Koordinator Informasi dan Komplain,Informasi dan Komplain,user,0220.02192,rsch1234
+"M. Rizal Ganda Sugara, SE",Plt Pemasaran,Pemasaran,user,0119.02177,rsch1234
+"Rani Ekasari Pratiwi, Amd.",IT,IT,super-admin,0518.02163,rsch1234
+"Agung Sunaryo, S.Kom",Ka Sub unit Informasi dan Teknologi,IT,super-admin,0715.02124,rsch1234
+"Haris Arifin, S.Kom",IT,IT,petugas-tik,0523.02239,rsch1234
+"Winda Ulifia c., Amd. Rad",Koordinator Radiologi,Radiologi,user,0119.01105,rsch1234
+"Vidia Yatmasari, Amd. Kes",Radiologi,Radiologi,user,1122.02174,rsch1234
+"M. Edo Ramadhan, Amd. Kes",Radiologi,Radiologi,user,1223.02273,rsch1234
+"Rosi Deviyaningtyas, Amd. Rad",Radiologi,Radiologi,user,3220.2199,rsch1234
+"Ahmad Irvan Roviqi, S.Kep., Ners",Koordinator Anturium,Anturium,user,0518.01186,rsch1234
+"M. Zainuri Wijaya, Amd. Kep",Perawat ICU,ICU,user,0220.01154,rsch1234
+"Desiyana, Amd. Kep",Perawat Anturium,Anturium,user,0911.01015,rsch1234
+"Riska Wulandari, S.Kep., Ners",Perawat Anturium,Anturium,user,1122.02170,rsch1234
+"Dwi Ayu Fitria Sari, S.Kep.Ners",Perawat Anturium,Anturium,user,1023.02264,rsch1234
+"Selvia Anggun Fitriana, S.Kep.Ners",Perawat Anturium,Anturium,user,0624.02301,rsch1234
+"Intan Septiyorini, S.Kep.Ners",Perawat Anturium,Anturium,user,0424.02291,rsch1234
+"Antonio Rudolfo, S.Kep.Ners",Perawat Lotus,Lotus,user,0624.02303,rsch1234
+dr. Hasbi Maulana Arsyad,Koordinator Dokter IGD,Dokter IGD,user,0820.01195,rsch1234
+dr. Agni Khairani,Dokter IGD,Dokter IGD,user,0223.02185,rsch1234
+dr. Rafid Ihsandino Prima,Dokter IGD,Dokter IGD,user,0223.02188,rsch1234
+dr. Kelvin Sunaryo,Dokter IGD,Dokter IGD,user,1023.02255,rsch1234
+dr. Nuril Amalia,Dokter IGD,Dokter IGD,user,1023.02256,rsch1234
+dr. Muhammad Yuda N,Dokter IGD,Dokter IGD,user,0424.02284,rsch1234
+"Ida Karismatika, S.Psi., M.Psi",Psikologi,Psikologi,user,1114.02115,rsch1234
+dr. Fatkhur Ruli Malik Qilsi,Direktur,Direksi,management,0915.01133,rsch1234
+"Andre Kartawidjaja, B.Sc",Ka. Umum dan Keuangan,Direksi,management,0309.02117,rsch1234
+dr. Dhea Anyssa Rachmati,Ka. Bidang Yanmed,Pelayanan Medik,management,0317.01158,rsch1234
+"dr. Andritta Febriana, Sp.MK",Ka. Bidang Jangmed,Penunjang Medik,management,102.402.322,rsch1234
+"apt. Khrisna Agung Cendekiawan, M.Farm., M.Kes., FISQua",Ka. Unit Farmasi,Farmasi,user,1116.01157,rsch1234
+"Elly Febry Taufany, S.Farm., Apt.",Koordinator Farmasi Rawat Inap,Farmasi Rawat Inap,user,0121.01220,rsch1234
+"Jalu Anggara Winadi, S.Farm., Apt.",Koordinator Gudang Farmasi,Gudang Farmasi,user,0918.01194,rsch1234
+"Yulia Nurlaili, S.Farm., Apt.",Koordinator Farmasi Rawat Jalan,Farmasi Rawat Jalan,user,0424.02287,rsch1234
+"Fatima Azzahra, S.Farm., Apt.",Apoteker Farmasi Rawat Inap,Farmasi Rawat Inap,user,102.202.173,rsch1234
+"Siti Ratifatul Firmaniah, Amd. Farm.",Asisten Apoteker Farmasi Rawat Inap,Farmasi Rawat Inap,user,0812.01004,rsch1234
+"Ana Sofia, Amd. Farm.",Asisten Apoteker Farmasi Rawat Jalan,Farmasi Rawat Jalan,user,0313.01006,rsch1234
+"Like Trisnawati A., Amd. Farm.",Asisten Apoteker Farmasi Rawat Inap,Farmasi Rawat Inap,user,2200.1140,rsch1234
+"Novita Dian Sari, Amd. Farm.",Asisten Apoteker Farmasi Rawat Inap,Farmasi Rawat Inap,user,1018.01197,rsch1234
+"Andini Putri Inti M., Amd. Farm.",Asisten Apoteker Farmasi Rawat Jalan,Farmasi Rawat Jalan,user,1007.01128,rsch1234
+"Yunita Andesia Putri, Amd.Farm",Asisten Apoteker Farmasi Rawat Jalan,Farmasi Rawat Jalan,user,0919.01134,rsch1234
+"Faiza ilma Zazila, Amd.Farm",Asisten Apoteker Farmasi Rawat Inap,Farmasi Rawat Inap,user,0919.01133,rsch1234
+Lia Fitriyaningrum. Amd. Farm.,Asisten Apoteker Farmasi Rawat Inap,Farmasi Rawat Inap,user,1119.01162,rsch1234
+"Alviandari Novita Sari, Amd. Farm.",Asisten Apoteker Farmasi Rawat Jalan,Farmasi Rawat Jalan,user,1119.01163,rsch1234
+"Hilwiyah Septi, Amd. Farm.",Asisten Apoteker Farmasi Rawat Jalan,Farmasi Rawat Jalan,user,0221.01224,rsch1234
+"Elin Cincia, Amd. Farm.",Asisten Apoteker Farmasi Rawat Inap,Farmasi Rawat Inap,user,0422.01254,rsch1234
+"Avan Aji Pratama, Amd. Farm.",Asisten Apoteker Gudang Farmasi,Gudang Farmasi,user,0422.01253,rsch1234
+"Ngatmiaseh, Amd. Farm.",Asisten Apoteker Farmasi Rawat Inap,Farmasi Rawat Inap,user,0722.02157,rsch1234
+"R. Fahriza Tita Nia, Amd. Farm.",Asisten Apoteker Farmasi Rawat Inap,Farmasi Rawat Inap,user,0722.02158,rsch1234
+"Anggi Tri Agustin, Amd. Farm.",Asisten Apoteker Farmasi Rawat Jalan,Farmasi Rawat Jalan,user,0722.02159,rsch1234
+"Arum Fidya P., Amd. Farm.",Asisten Apoteker Farmasi Rawat Inap,Farmasi Rawat Inap,user,1013.01091,rsch1234
+Siti Tik'atul,Asisten Apoteker Farmasi Rawat Inap,Farmasi Rawat Inap,user,0723.02196,rsch1234
+Mifta Dwi Maharani,Asisten Apoteker Farmasi Rawat Inap,Farmasi Rawat Inap,user,0823.02198,rsch1234
+Lintang Samahita Putri,Asisten Apoteker Farmasi Rawat Inap,Farmasi Rawat Inap,user,1023.02260,rsch1234
+Theresiana Cristin Yudhitya,Asisten Apoteker Farmasi Rawat Inap,Farmasi Rawat Inap,user,1023.02263,rsch1234
+Alya Eka Dhyra Mardini,Asisten Apoteker Farmasi Rawat Jalan,Farmasi Rawat Jalan,user,1123.02270,rsch1234
+Treni Indriana,Asisten Apoteker Farmasi Rawat Jalan,Farmasi Rawat Jalan,user,1223.02271,rsch1234
+Hasan Huda,Asisten Apoteker Gudang Farmasi,Gudang Farmasi,user,0124.02274,rsch1234
+"Arif Fadoil Isfirori, Amd.Farm",Asisten Apoteker Farmasi Rawat Jalan,Farmasi Rawat Jalan,user,0124.02275,rsch1234
+Rizma Dwi Rizki,Asisten Apoteker Farmasi Rawat Inap,Farmasi Rawat Inap,user,0624.02308,rsch1234
+"Fareintis Rahayu Idamiah, Amd. Keb",Bidan Tulip,Tulip,user,1014.01113,rsch1234
+"Ajeng Putri Kartika Sari, Amd. Keb",Koordinator Bersalin,Bersalin,user,0210.01045,rsch1234
+"Puji Setiya Rini, Amd. Keb",Bidan Bersalin,Bersalin,user,1009.01046,rsch1234
+"Suprik Atin, Amd. Keb",Bidan Bersalin,Bersalin,user,0214.01090,rsch1234
+"Nur Amalia, Amd. Keb",Bidan Bersalin,Bersalin,user,0220.01155,rsch1234
+"Risa Fitri Ratnasari, Amd. Keb",Bidan Bersalin,Bersalin,user,0519.01121,rsch1234
+"Wahyuningsih, Amd. Keb",Bidan Bersalin,Bersalin,user,0121.01219,rsch1234
+"Selfi Eka Suraidha, Amd. Keb",Koordinator Tulip,Tulip,user,111001042,rsch1234
+"Lidya Octavia Rachmawati, S.Tr. Keb",Bidan Tulip,Tulip,user,1218.01115,rsch1234
+"Putri Diah Ayu A., S.Tr. Keb",Bidan Tulip,Tulip,user,0122.01240,rsch1234
+"Kifta Aria Dewi, S.Kep.Ners",Bidan Tulip,Tulip,user,0424.02293,rsch1234
+"Dianti Anggraini , S.Kep.Ners",Bidan Tulip,Tulip,user,0224.02278,rsch1234
+"Yohana Karolina Patty, Amd. Kep",Koordinator Perinatologi,Perinatologi,user,0119.01102,rsch1234
+"Idza Amruhu Rochim, S.Kep., Ners",Perawat Perinatologi,Perinatologi,user,0519.01124,rsch1234
+"Putrinda Intan M., Amd. Kep",Perawat Perinatologi,Perinatologi,user,0220.01158,rsch1234
+"Nur Fita Fatmawati, S. Kep.Ners",Perawat Perinatologi,Perinatologi,user,0220.01142,rsch1234
+"Lilik Handayana, Amd. Kep",Perawat Perinatologi,Perinatologi,user,0923.02200,rsch1234
+"Imroatus Shalihah, Amd.Kep",Perawat Perinatologi,Perinatologi,user,0823.02252,rsch1234
+"Hiqmatul Faizzah, S.Kep.Ners",Perawat Perinatologi,Perinatologi,user,1023.02266,rsch1234
+"Verina Sari Rahmadiar, S.Kep.Ners",Perawat Perinatologi,Perinatologi,user,0224.02282,rsch1234
+"Fitri Nur Azizah, Amd. Per. Kes",Ka. Unit Rekam Medis,Rekam Medis,user,0111.01058,rsch1234
+"Siti Syarifah, S.ST",Koordinator Rekam Medis,Rekam Medis,user,0813.01059,rsch1234
+"Mihda Monika Rani, S.ST",Rekam Medis,Rekam Medis,user,0315.01126,rsch1234
+Zahrotul Jannah,Rekam Medis,Rekam Medis,user,1018.01198,rsch1234
+Miftahul Ulum,Rekam Medis,Rekam Medis,user,0119.01106,rsch1234
+Dylan Himmasari,Rekam Medis,Rekam Medis,user,1219.01171,rsch1234
+Devi Nurmala Sari,Rekam Medis,Rekam Medis,user,0320.01186,rsch1234
+Mega Purnama Dewi Setiyowati,Rekam Medis,Rekam Medis,user,0522.02156,rsch1234
+dr. Nurin Kamila Suwandi Putri,Ka. Unit Tim Casemix,Tim Komite,user,0223.02187,rsch1234
+Misnawi,Koordinator TPP,TPP,user,0412.02083,rsch1234
+Herlis Yulian Dewi,Pendaftaran - TPP,TPP,user,0209.02101,rsch1234
+"Dita Wahyu S., S.KM",Pendaftaran - TPP,TPP,user,0716.02137,rsch1234
+Mega Asmadini,Informasi dan Komplain - Customer Service,Informasi dan Komplain,user,0316.02136,rsch1234
+"Faidatul Andawiyah, S.ST",Ka. Unit Gizi,Gizi,user,0316.01140,rsch1234
+"Freshtin Yuldhialita, S.ST",Gizi,Gizi,user,0419.01119,rsch1234
+"Ariesa Dandayyan, S.ST",Gizi,Gizi,user,1123.02269,rsch1234
+"Dwi Ningtyas Anggraini, S.Kep",Koordinator ICU,ICU,user,0110.01016,rsch1234
+"Nur Latifah, Amd. Kep",Perawat ICU,ICU,user,0215.01117,rsch1234
+"Fuad Arif, S.Kep., Ners",Perawat OK,OK,user,0219.01113,rsch1234
+"Wahyu Libasut Toyibah, Amd. Kep",Perawat ICU,ICU,user,1017.01174,rsch1234
+"Andriyas Santoso, S.Kep., Ners",Perawat ICU,ICU,user,0220.01145,rsch1234
+"Fabian Riza Kurnia, S.Kep., Ners",Perawat ICU,ICU,user,1215.01135,rsch1234
+"Andy Yudhistira Kristanto, S.Kep., Ners",Perawat ICU,ICU,user,0723.02194,rsch1234
+"Afthon Yazid Abrori, S.Kep., Ners",Perawat ICU,ICU,user,1220.01204,rsch1234
+"Suharnanik,S.Kep.Ners",Koordinator Perawat IGD,Perawat IGD,user,0309.01022,rsch1234
+"M. Gozali, S.Kep.Ners",Perawat IGD,Perawat IGD,user,0812.01035,rsch1234
+"Mia Komariah, S.Kep.Ners",Perawat IGD,Perawat IGD,user,1213.01088,rsch1234
+"Imam Subakti, S.Kep.Ners",Perawat IGD,Perawat IGD,user,0814.01132,rsch1234
+"Piter Winata Putra, Amd. Kep",Perawat Alamanda,Alamanda,user,0814.01133,rsch1234
+"Arif Mulya Andani, S.Kep., Ners",Perawat IGD,Perawat IGD,user,0515.01131,rsch1234
+"NS. Lukman Nul Hakim, S.Kep.",Perawat Teratai,Teratai,user,0918.01195,rsch1234
+"Zainul Arifin, S.Kep.Ners",Perawat IGD,Perawat IGD,user,0910.01024,rsch1234
+"Tri Pratanto,S.Kep.Ners",Perawat IGD,Perawat IGD,user,0219.01112,rsch1234
+"Happy Puspitarina, S.Kep.Ners",Perawat IGD,Perawat IGD,user,0610.01032,rsch1234
+"Ahmad Harist Faroid, S.Kep., Ners",Perawat IGD,Perawat IGD,user,0819.01130,rsch1234
+"Chahyarina Putri Pangesti, S.Kep., Ners",Perawat IGD,Perawat IGD,user,0120.01173,rsch1234
+"Hoirul Anam, S.Kep., Ners",Perawat Alamanda,Alamanda,user,0519.01126,rsch1234
+"Ahmad Baihaqi, S.Kep., Ners",Perawat Hemodialisis,Hemodialisis,user,1220.01201,rsch1234
+"Maddaddillah Nadhif, S.Kep.Ners",Perawat IGD,Perawat IGD,user,0424.02294,rsch1234
+"Yeni Pusparini, S.Kep.Ners",Perawat Lotus,Lotus,user,0424.02295,rsch1234
+"Valentina Dini Pangesti, Amd.",Ka. Unit Keuangan,Keuangan,user,0109.02086,rsch1234
+"Nila Kurnia Trisnovita, Amd.",Keuangan,Keuangan,user,0112.02082,rsch1234
+Ratih Linda Yuanita,Keuangan,Keuangan,user,0614.02128,rsch1234
+"Mareta Almalia, Amd.",Akutansi,Akutansi,user,1122.02238,rsch1234
+Endah Saripeni,Koordinator Kasir,Kasir,user,0610.02084,rsch1234
+"Rina Fitriana, S.KM",Sekretariat,Sekretariat,user,0516.02135,rsch1234
+drg. Ongky Hidayat Pratama Putra,Tim Komite K3RS,Tim Komite,user,1117.01175,rsch1234
+"Andri Pamuji, S.Kep., Ners",Ka.Seksi SDM Keperawatan & Komper,Tim Komite,user,0414.01102,rsch1234
+"Ely Diah Kristian Dini, S.Kep.Ners",Tim Komite PPI,Tim Komite,user,1211.01020,rsch1234
+"Yogi Waskito, S.Kep., Ners",Tim Komite PMKP,Tim Komite,user,0315.01166,rsch1234
+"Ns. Agil Khoironi Firdaus, S.Kep",Tim Komite PKRS,Tim Komite,user,0110.01013,rsch1234
+"Ida Istianah, Amd. Kep",Koordinator Ruang Rosalina,Rosalina,user,1213.01086,rsch1234
+"Rosita Debby Irawan, S.Kep., Ners",Koordinator Lotus,Lotus,user,0119.01103,rsch1234
+"Inas Mudrika Almarwah, S.Kep., Ners",Perawat Rosalina,Rosalina,user,0319.01116,rsch1234
+"Ika Rahmawati, S.Kep., Ners",Perawat Rosalina,Rosalina,user,0919.01135,rsch1234
+"Umamul Faqih Nurul Y., S.Kep., Ners",Perawat Rosalina,Rosalina,user,0518.01192,rsch1234
+"Mawaddatul Hasanah, S.Kep., Ners",Perawat Rosalina,Rosalina,user,0819.01131,rsch1234
+"Eka Sugiyanti, Amd. Kep",Perawat Rosalina,Rosalina,user,0911.01064,rsch1234
+"Cahyono Saiful Anwar, S.Kep., Ners",Perawat OK,OK,user,1119.01164,rsch1234
+"Venti Kristian Utami, S.Kep.Ners",Perawat Rosalina,Rosalina,user,0423.02193,rsch1234
+"Diana Marta Dewi, S.Kep.Ners",Perawat Hemodialisis,Hemodialisis,user,1023.02258,rsch1234
+"Jundi Ghifari Ridho Harianto, S.Kep.Ners",Perawat Hemodialisis,Hemodialisis,user,0424.02292,rsch1234
+"Ghifari Alta Choironi, S.Kep., Ners",Perawat ICU,ICU,user,0624.02299,rsch1234
+"Erfina Lestari, S.Kep.Ners",Koordinator Ruang Alamanda,Alamanda,user,0817.01168,rsch1234
+"Tri Puri Rahayu, S.Kep. Ners",Perawat Alamanda,Alamanda,user,1117.01177,rsch1234
+"Diah Arum Indiastuti, S.Kep.Ners",Perawat Alamanda,Alamanda,user,0819.01129,rsch1234
+"Dani Wuryanto, S.Kep.Ners",Perawat Alamanda,Alamanda,user,0220.01147,rsch1234
+"Rifqoh Robihah, S.Kep.Ners",Perawat Alamanda,Alamanda,user,0223.02184,rsch1234
+"Cindhy Ayu Meillani, S.Kep., Ners",Perawat Alamanda,Alamanda,user,1122.02171,rsch1234
+"Moh. Nurul Arifin, S.Kep., Ners",Perawat Alamanda,Alamanda,user,0623.02195,rsch1234
+"Elok Maulidatul Wahidah Mumtasya, S.Kep.Ners",Koordinator Lotus,Lotus,user,1023.02265,rsch1234
+"Ratih Aprilita Wulandari, S.Kep.Ners",Perawat Alamanda,Alamanda,user,0224.02281,rsch1234
+"Eka Fina Herlinda, S.Kep.Ners",Perawat Lotus,Lotus,user,0424.02289,rsch1234
+"Siti Sulfatus Saniyah, S.Kep.Ners",Perawat Alamanda,Alamanda,user,0624.02302,rsch1234
+"Yeni Susilowati, S.Kep., Ners",Koordinator Ruangan Teratai,Teratai,user,0316.01139,rsch1234
+"Habibatul Masruroh, Amd. Kep",Perawat Teratai,Teratai,user,1117.01178,rsch1234
+"Rizky Amalia Ulul Azizah, S.Tr. Kep",Perawat Teratai,Teratai,user,0718.01188,rsch1234
+"Hendy Kurniawan, S.Kep., Ners",Perawat Teratai,Teratai,user,0220.01143,rsch1234
+"Siti Samiah Dewi Kusuma Wati, Amd. Kep",Perawat Teratai,Teratai,user,0810.01033,rsch1234
+"Endah Puji Astutik, S.Kep., Ners",Perawat Rosalina,Rosalina,user,0919.01137,rsch1234
+"NS. Tri Yuliana, S.Kep.",Perawat Teratai,Teratai,user,0911.01066,rsch1234
+"Andriani, S.Kep.Ners",Perawat Teratai,Teratai,user,0510.01014,rsch1234
+"Muslehatun Hasanah ,S.Kep.Ners",Perawat Teratai,Teratai,user,1022.02172,rsch1234
+"Nantaka Resi Diniyan, S.Kep.Ners",Perawat IGD,Perawat IGD,user,1023.02203,rsch1234
+"Deby Permatasari, S.Kep., Ners",Perawat Rosalina,Rosalina,user,1122.02169,rsch1234
+"Diah Ayuningrum Amini, S.Kep., Ners",Perawat Hemodialisis,Hemodialisis,user,1122.02180,rsch1234
+"Natasya Dinda Hutasoit, S.Kep.Ners",Perawat Anturium,Anturium,user,0224.02280,rsch1234
+"Rindy Erlinda, S.Kep.Ners",Perawat Teratai,Teratai,user,0624.02306,rsch1234
+"Afifatuz Zakiyah, S.Kep., Ners",Perawat Rosalina,Rosalina,user,0824.02311,rsch1234
+"Adi Purnomo, S.Kep",Koordinator OK,OK,user,0313.01036,rsch1234
+"Rakhmad Hidayat, Amd. Kep",Perawat OK,OK,user,0110.01018,rsch1234
+"Septian Dharma Wijaya, Amd. Kep",Perawat OK,OK,user,1115.01134,rsch1234
+"Ririn Setyowati, S. Kep",Perawat OK,OK,user,0109.01025,rsch1234
+"Risqi Anggriawan, Amd. Kep",Perawat OK,OK,user,1215.01136,rsch1234
+"Ayu Anggraeni, S.Kep.Ners",Perawat OK,OK,user,0823.02194,rsch1234
+"Erik Arisandi, S.Kep.Ners",Perawat OK,OK,user,0823.02197,rsch1234
+"M. Ali Mufti, S.Kep., Ners",Perawat OK,OK,user,0119.01110,rsch1234
+"Nur Lela Fitriyani, S.Kep., Ners",Koordinator Poli,Poli,user,0220.01176,rsch1234
+"Fara Dinasari, S.Kep., Ners",Perawat Poli,Poli,user,0215.01120,rsch1234
+"Risvia Setyo Arieviyanti, Amd. Kep",Perawat Poli,Poli,user,0109.01021,rsch1234
+"Eli Siva, S.Kep., Ners",Perawat Poli,Poli,user,0219.01125,rsch1234
+"Sely Selvia Aodina, S.Kep., Ners",Perawat Poli,Poli,user,0220.01177,rsch1234
+Wreda Yuniarti,Perawat Poli,Poli,user,0808.02080,rsch1234
+"Siti Mutmainah, S.Kep., Ners",Perawat Poli,Poli,user,0320.01184,rsch1234
+"Intin Wahyuningtyas, Amd. Kep",Perawat Poli,Poli,user,0110.01063,rsch1234
+"Imsakiyah Izza Ramadhani, S.Tr. Kep",Perawat Poli,Poli,user,1218.01101,rsch1234
+Wahyuning Intan Nilamsari,Perawat Poli,Poli,user,0309.01047,rsch1234
+"Lea Anugrah Ramadhan, Amd. RO",Perawat Poli,Poli,user,0822.02164,rsch1234
+"Yasinta Fransisca Anjela Egho, Amd. Kep",Perawat Poli,Poli,user,0220.01175,rsch1234
+"Muhammad Allan Kusuma Bhakti, S.Kes",Perawat Poli,Poli,user,0823.02250,rsch1234
+"Nadiyyatul Hasanah, S.Kes.Ftr",Perawat Poli,Poli,user,1123.02268,rsch1234
+Dewi Marta Wulansari,Perawat Poli,Poli,user,1110.02087,rsch1234
+"Devi Eka Safitri, S.Kep., Ners",Perawat Poli,Poli,user,0624.02297,rsch1234
+"Wida Nurholilah, S.Kep.Ners",Perawat Poli,Poli,user,0624.02307,rsch1234
+"Elfira Octa Periza, S.Kep.Ners",Koordinator Hemodialisis,Hemodialisis,user,0109.01008,rsch1234
+"Mila Dwi Lestari,S.Kep.Ners",Perawat Hemodialisis,Hemodialisis,user,0415.01125,rsch1234
+"Mohammad As'ad Ridhwan Rizky, S.Kep., Ners",Perawat Hemodialisis,Hemodialisis,user,0919.01138,rsch1234
+"Muklas Fariadi S., S.Kep., Ners",Perawat Hemodialisis,Hemodialisis,user,0320.01182,rsch1234
+"Kholidatin Nasikhah, S.Kep., Ners",Perawat Hemodialisis,Hemodialisis,user,1219.01170,rsch1234
+"Leanidha Erywiyatno, Amd. AK",Koordinator Laboratorium,Laboratorium,user,0212.01069,rsch1234
+"Zatika Budianti, Amd. Kes",Laboratorium,Laboratorium,user,1112.01068,rsch1234
+"Ursi Ainur Rokhmah, Amd. AK",Laboratorium,Laboratorium,user,0813.01094,rsch1234
+"Herliya Ilmi Muhallah, Amd. Kes",Laboratorium,Laboratorium,user,0514.01135,rsch1234
+"Hawarizmi Dwi Nanda Rusdiyanto, Amd. Kes",Laboratorium,Laboratorium,user,0516.01150,rsch1234
+"Ahmad Ainul Fawaid, Amd. AK",Laboratorium,Laboratorium,user,0817.01167,rsch1234
+"Ita Aprliana, Amd. AK",Laboratorium,Laboratorium,user,0318.01183,rsch1234
+"Zahrotul Wardaniah, Amd. Kes",Laboratorium,Laboratorium,user,0718.01190,rsch1234
+"Fitri A. Novianti, Amd. Kes",Laboratorium,Laboratorium,user,1120.01215,rsch1234
+"Della Ika Putridamayanti, Amd. Kes",Laboratorium,Laboratorium,user,0721.01234,rsch1234
+"Andita Pratika Sari, Amd. Kes",Laboratorium,Laboratorium,user,0422.01251,rsch1234
+Abel Siska Ismi M.,Laboratorium,Laboratorium,user,0222.01245,rsch1234
+Mohamad Risqi Fathoni,Koordinator Driver Keamanan,Driver,user,1108.02104,rsch1234
+Mohammad Muslim,Kebersihan,Kebersihan,user,1208.02108,rsch1234
+Slamet Yulianto,Kebersihan,Kebersihan,user,0909.02113,rsch1234
+Yudha Agustio,CSSD,CSSD,user,0220.02207,rsch1234
+"Hendrawati Tarihoran, S. Kep",Ka. Bidang Keperawatan,Ka. Bidang Keperawatan,user,10.901.012,rsch1234
+"ELMITA ANGGRIANI, S.Kep",Ka.Seksi Asuhan Keperawatan,Ka.Seksi Asuhan Keperawatan,user,41.001.031,rsch1234
+"Bagus Fahrudin, Amd.Kes",Perawat Poli,Poli,user,102.402.321,rsch1234
+"dr. SUSILO WARDHANI S, MM",Ka. Unit SPI,SPI,user,11.201.072,rsch1234
+Edo Candra Putra,Security,Security,user,0125.00113,rsch1234
+"Dita Aristyana Dewi, S.P",Pemasaran,Pemasaran,user,0125.02249,rsch1234
+Dita Novia Ayuanto,Asisten Apoteker Farmasi Rawat Jalan,Farmasi Rawat Jalan,user,0924.02317,rsch1234
+Rosa Livia Romadona,Asisten Apoteker Farmasi Rawat Inap,Farmasi Rawat Inap,user,0924.02318,rsch1234
+"Amirul Agadhafi, S.Kep.Ners",Perawat Alamanda,Alamanda,user,0923.02202,rsch1234
+Abdul Mufid Efendi,IT,IT,petugas-tik,0125.02248,rsch1234
+Defi Munawaroh,Perawat Tulip,Tulip,user,0721.01231,rsch1234
+Nur Eka Noviani Budiarti,Perawat Tulip,Tulip,user,0924.02315,rsch1234
+Priscilia Amrik Kondangkaton,Bidan Bersalin,Bersalin,user,1224.02338,rsch1234
+"Raditya Putra Yuwana, S.Kep.Ners",Perawat IGD,Perawat IGD,user,0924.02316,rsch1234
+"Alief Aulia Rochmaniah, S.Farm.Apt",Apoteker Farmasi Rawat Jalan,Farmasi Rawat Jalan,user,0125.02340,rsch1234
+"Divano Andriyan Febrianto, Amd",Asisten Apoteker Farmasi Rawat Jalan,Farmasi Rawat Jalan,user,0125.02339,rsch1234
+"Ritra Anesia Muziza, Amd.Kes Rad",Radiologi,Radiologi,user,1224.02337,rsch1234
+dr. Fadhlan Abdur Rahman,Dokter IGD,Dokter IGD,user,0325.02342,rsch1234
+Rizal Setyobudi,Pajak,Pajak,user,0325.02250,rsch1234
+Dimas Adi Firmansyah,Umum RT - IPSRS,IPSRS,petugas-sarpras,0325.02251,rsch1234
+"Rifki Rifatul Hikmah, S.Kep.Ners",Perawat Lotus,Lotus,user,0425.02345,rsch1234
+"Khofiatul Hasanah, S.Kep.Ners",Perawat Lotus,Lotus,user,0425.02347,rsch1234
+"Devi Nur Asih, S.Kep.Ners",Perawat Lotus,Lotus,user,0425.02346,rsch1234
+"Siti Aysah, S.Kep.Ners",Perawat Lotus,Lotus,user,0425.02348,rsch1234
+Sri Astatik,Perawat Poli,Poli,user,0425.02349,rsch1234
+Lutfi Sendy Prayoga,Asisten Apoteker Farmasi Rawat Jalan,Farmasi Rawat Jalan,user,0425.02350,rsch1234
+dr. Moh. Lutfi Hasbulah,Dokter IGD,Dokter IGD,user,0525.022351,rsch1234
+dr. Cindy Abelia Lukito,Dokter IGD,Dokter IGD,user,0625.02353,rsch1234
+"Selvia Fajriyatin Nikmah, S.Kep.Ners",Perawat Teratai,Teratai,user,0725.02357,rsch1234
+Enggar Silo Pakarti,Perawat Hemodialisis,Hemodialisis,user,0320.01216,rsch1234
+"Rachmad Satriya Illahi, S.Kep.Ners",Perawat OK,OK,user,0725.02358,rsch1234
+Ana Shafira Nur Fadila,Perawat OK,OK,user,0725.02359,rsch1234
+"Putri Djatsiyah, Amd.Keb",Bidan Bersalin,Bersalin,user,0725.02360,rsch1234
+AVINDA DWI NURWANTI,HRD AJK,HRD AJK,user,0725.00125,rsch1234
+Deby Apriliyanti,Asisten Apoteker Farmasi Rawat Inap,Farmasi Rawat Inap,user,0825.02361,rsch1234
+MUHAMAD IRFAN MAULANA,Pendaftaran - TPP,TPP,user,0925.00127,rsch1234
+dr. Natasya Febrilia Yulianti,Dokter IGD,Dokter IGD,user,1025.02366,rsch1234
+"Ivtitahul Hidayati, S.Kep.Ners",Perawat IGD,Perawat IGD,user,1025.02368,rsch1234
+Rohimatul Hasanah S.Kep.Ners,Perawat Teratai,Teratai,user,1025.02369,rsch1234
+"Ike Krisiana, S.Kep.Ners",Perawat Alamanda,Alamanda,user,1025.02371,rsch1234
+dr. Reefi Budi Rizki,Dokter IGD,Dokter IGD,user,1125.02372,rsch1234
+"M.Nauval Rahmatullah, S.Kep.Ners",Perawat Alamanda,Alamanda,user,1125.02373,rsch1234
+"kanza Hayu Aprilia Putri, S.E",Sekretariat,Sekretariat,user,1125.02374,rsch1234
+"Nia Indah Sari, S.Tr.Keb",Bidan Tulip,Tulip,user,1125.02375,rsch1234
+"Dinda Yaumil Grazzia, S.E",Kepegawaian,Kepegawaian dan Diklat,user,0126.02254,rsch1234
+dr. Rizky Pratama Yuliarto,Dokter IGD,Dokter IGD,user,0126.02392,rsch1234
+dr. Annurria Rahmawati Solehah,Dokter IGD,Dokter IGD,user,0126.02393,rsch1234
+dr. Christika Ayu Wedha Murti,Dokter IGD,Dokter IGD,user,0126.02394,rsch1234
+"Agustin Lutfiana Nurul Maulida, S.Kep.Ners",Perawat Poli,Poli,user,0326.02402,rsch1234
+"Fizal Afandi, S.Kep.Ners",Perawat Rosalina,Rosalina,user,0326.02403,rsch1234
+"Lula Apriliya Puteri Bintari, S.Kep.Ners",Perawat Perinatologi,Perinatologi,user,0326.02401,rsch1234
+"Adinda Widyasari Amalia, S.Kep.Ners",Perawat Rosalina,Rosalina,user,0326.02400,rsch1234
+"Ayu Oktafiana, S.Kep.Ners",Perawat Lotus,Lotus,user,0326.02399,rsch1234
+"Zulfaa Ariyani Cahya Ningrum, S.Kep.Ners",Perawat Perinatologi,Perinatologi,user,0326.02398,rsch1234
+"Rodhistya Athoillah , S.Kep.Ners",Perawat Hemodialisis,Hemodialisis,user,0426.02404,rsch1234
+Marendra Fajar Hernanda,Asisten Apoteker Farmasi Rawat Jalan,Farmasi Rawat Jalan,user,0526.02405,rsch1234
+"Muhammad Arifin Farid, Amd.Kes",Radiologi,Radiologi,user,0626.02406,rsch1234
+"Abdurrahman Wahid, S.Kep.Ners",Perawat Anturium,Anturium,user,0726.02408,rsch1234
+"Novia Qomariah,S.Kep.Ners",Perawat Anturium,Anturium,user,0726.02410,rsch1234
+"Indah Sofiatul Maskuro, S.Kep.Ners",Perawat Perinatologi,Perinatologi,user,0726.02409,rsch1234
+"Nurul Affida Wulandari, S.Kep.Ners",Koordinator Perinatologi,Perinatologi,user,0726.02407,rsch1234
+"Mochammad Wafi Rizqullah, S.Kep.Ners",Perawat Hemodialisis,Hemodialisis,user,0726.02411,rsch1234
+"Chamelia Zaidah Uci Saputra, Amd.Keb",Bidan Bersalin,Bersalin,user,0826.02412,rsch1234
+"Maryatul Qibtiyah, Amd.Keb",Bidan Bersalin,Bersalin,user,0826.02414,rsch1234
+"Vierella Oksana Danes, S.Tr.Keb.Bdn",Bidan Bersalin,Bersalin,user,0826.02413,rsch1234
+"Maulida Adelia Putri, S.Keb. Bdn",Bidan Bersalin,Bersalin,user,0826.02415,rsch1234
+"Rahayu Panjang Yuswoningsih, S.Tr.Keb",Bidan Bersalin,Bersalin,user,0926.02416,rsch1234
+"apt.Siti Zulaiha, S.Farm",Apoteker Farmasi Rawat Inap,Farmasi Rawat Inap,user,0926.02417,rsch1234
+"apt.Muhammad Rafli, S.Farm",Apoteker Farmasi Rawat Jalan,Farmasi Rawat Jalan,user,0926.02418,rsch1234
+Eni Via Windarti,Perawat Hemodialisis,Hemodialisis,user,0826.02419,rsch1234
+"Prima Andi Saputra, Amd.Kep",Perawat Hemodialisis,Hemodialisis,user,0926.02422,rsch1234
+dr. Bella Jiwangga,Dokter IGD,Dokter IGD,user,1026.02423,rsch1234
