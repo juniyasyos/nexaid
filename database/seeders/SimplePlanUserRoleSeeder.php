@@ -5,6 +5,7 @@ namespace Database\Seeders;
 use App\Domain\Iam\Models\AccessProfile;
 use App\Models\User;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
 
 class SimplePlanUserRoleSeeder extends Seeder
@@ -41,6 +42,7 @@ class SimplePlanUserRoleSeeder extends Seeder
 
     public function run(): void
     {
+        $startedAt = microtime(true);
         $csvFile = database_path('simple_plan_users.csv');
 
         if (! file_exists($csvFile)) {
@@ -94,9 +96,7 @@ class SimplePlanUserRoleSeeder extends Seeder
             return;
         }
 
-        $matchedExisting = 0;
-        $createdUsers = 0;
-        $assignedRoles = 0;
+        $parsedRows = [];
         $skippedRows = 0;
 
         while (($row = fgetcsv($handle)) !== false) {
@@ -124,40 +124,144 @@ class SimplePlanUserRoleSeeder extends Seeder
                 continue;
             }
 
-            // Cari berdasarkan NIP; hanya create jika belum ada di tabel users
-            $user = User::where('nip', $nip)->first();
-
-            if (! $user) {
-                $user = User::create([
-                    'nip' => $nip,
-                    'name' => $name,
-                    'email' => null,
-                    'password' => Hash::make($password !== '' ? $password : 'rsch1234'),
-                    'status' => 'active',
-                ]);
-                $createdUsers++;
-            } else {
-                $matchedExisting++;
-            }
-
-            // Lepas bundle khusus Simple Plan lain (jika ada) tanpa menyentuh bundle aplikasi lain
-            $otherSimplePlanIds = array_values(array_diff($exclusiveBundleIds, [$profile->id]));
-            if (! empty($otherSimplePlanIds)) {
-                $user->accessProfiles()->detach($otherSimplePlanIds);
-            }
-
-            // Pasang bundle sesuai role di users.xlsx
-            $user->accessProfiles()->syncWithoutDetaching([$profile->id]);
-            $assignedRoles++;
+            $parsedRows[$nip] = [
+                'nip' => $nip,
+                'name' => $name,
+                'password' => $password !== '' ? $password : 'rsch1234',
+                'profile_id' => $profile->id,
+            ];
         }
 
         fclose($handle);
 
+        if (empty($parsedRows)) {
+            $this->command->warn('⚠️ Tidak ada data user valid untuk di-seed.');
+
+            return;
+        }
+
+        $now = now();
+        $allNips = array_keys($parsedRows);
+        $passwordHashCache = [];
+
+        $matchedExisting = 0;
+        $createdUsers = 0;
+        $assignedRoles = 0;
+
+        // Jalankan dalam transaksi + bulk query langsung agar tidak memicu
+        // UserObserver / UserAccessProfileObserver (HTTP sync sinkron per user).
+        DB::transaction(function () use (
+            $parsedRows,
+            $allNips,
+            $exclusiveBundleIds,
+            $now,
+            &$passwordHashCache,
+            &$matchedExisting,
+            &$createdUsers,
+            &$assignedRoles
+        ): void {
+            // 1. Prefetch user existing berdasarkan NIP dalam 1 query
+            $existingUserIdsByNip = User::whereIn('nip', $allNips)
+                ->pluck('id', 'nip')
+                ->all();
+
+            // 2. Bulk insert hanya user yang NIP-nya belum ada
+            $usersToInsert = [];
+            $newNips = [];
+
+            foreach ($parsedRows as $nip => $item) {
+                if (isset($existingUserIdsByNip[$nip])) {
+                    $matchedExisting++;
+                    continue;
+                }
+
+                $rawPassword = $item['password'];
+                if (! isset($passwordHashCache[$rawPassword])) {
+                    $passwordHashCache[$rawPassword] = Hash::make($rawPassword);
+                }
+
+                $usersToInsert[] = [
+                    'nip' => $nip,
+                    'name' => $item['name'],
+                    'email' => null,
+                    'password' => $passwordHashCache[$rawPassword],
+                    'status' => 'active',
+                    'created_at' => $now,
+                    'updated_at' => $now,
+                ];
+                $newNips[] = $nip;
+            }
+
+            if (! empty($usersToInsert)) {
+                foreach (array_chunk($usersToInsert, 200) as $chunk) {
+                    DB::table('users')->insert($chunk);
+                }
+
+                $createdUsers = count($usersToInsert);
+
+                $createdUserIdsByNip = User::whereIn('nip', $newNips)
+                    ->pluck('id', 'nip')
+                    ->all();
+
+                $existingUserIdsByNip = $existingUserIdsByNip + $createdUserIdsByNip;
+            }
+
+            // 3. Kelompokkan user berdasarkan target profile_id untuk bulk detach & bulk insert
+            $userIdsByTargetProfile = [];
+            $pivotRowsToInsert = [];
+
+            foreach ($parsedRows as $nip => $item) {
+                $userId = $existingUserIdsByNip[$nip] ?? null;
+                if (! $userId) {
+                    continue;
+                }
+
+                $targetProfileId = $item['profile_id'];
+                $userIdsByTargetProfile[$targetProfileId][] = $userId;
+
+                $pivotRowsToInsert[] = [
+                    'user_id' => $userId,
+                    'access_profile_id' => $targetProfileId,
+                    'created_at' => $now,
+                    'updated_at' => $now,
+                ];
+            }
+
+            // Lepas bundle eksklusif Simple Plan lain tanpa menyentuh bundle aplikasi lain
+            if (! empty($exclusiveBundleIds)) {
+                foreach ($userIdsByTargetProfile as $targetProfileId => $userIds) {
+                    $otherSimplePlanIds = array_values(array_diff($exclusiveBundleIds, [$targetProfileId]));
+                    if (empty($otherSimplePlanIds)) {
+                        continue;
+                    }
+
+                    foreach (array_chunk($userIds, 500) as $userChunk) {
+                        DB::table('user_access_profiles')
+                            ->whereIn('user_id', $userChunk)
+                            ->whereIn('access_profile_id', $otherSimplePlanIds)
+                            ->delete();
+                    }
+                }
+            }
+
+            // Bulk insert pivot relasi user <-> access_profile (idempotent)
+            if (! empty($pivotRowsToInsert)) {
+                foreach (array_chunk($pivotRowsToInsert, 500) as $chunk) {
+                    DB::table('user_access_profiles')->insertOrIgnore($chunk);
+                }
+
+                $assignedRoles = count($pivotRowsToInsert);
+            }
+        });
+
+        $elapsedMs = (int) round((microtime(true) - $startedAt) * 1000);
+
         $this->command->newLine();
-        $this->command->info('✅ SimplePlanUserRoleSeeder selesai!');
+        $this->command->info("✅ SimplePlanUserRoleSeeder selesai dalam {$elapsedMs}ms!");
         $this->command->info("   User existing ditemukan (by NIP) : {$matchedExisting}");
         $this->command->info("   User baru dibuat                 : {$createdUsers}");
         $this->command->info("   Total role bundle di-assign      : {$assignedRoles}");
         $this->command->info("   Baris dilewati                   : {$skippedRows}");
+        $this->command->info('   ℹ️ Jalankan 1x Sync Users dari panel IAM untuk push ke aplikasi client.');
     }
 }
