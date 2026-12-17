@@ -17,6 +17,12 @@ class SimplePlanSeeder extends Seeder
     {
         $admin = User::where('nip', '0000.00000')->first();
 
+        $host = env('HOST_IP') ?: (parse_url((string) config('app.url'), PHP_URL_HOST) ?: '127.0.0.1');
+        $bePort = env('SIMPLE_PLAN_HOST_PORT', 7400);
+        $fePort = env('FE_SIMPLE_PLAN_HOST_PORT', 7410);
+        $beUrl = rtrim((string) env('SIMPLE_PLAN_URL', "http://{$host}:{$bePort}"), '/');
+        $feUrl = rtrim((string) env('FE_SIMPLE_PLAN_URL', "http://{$host}:{$fePort}"), '/');
+
         $app = Application::updateOrCreate(
             ['app_key' => 'simple-plan'],
             [
@@ -24,10 +30,10 @@ class SimplePlanSeeder extends Seeder
                 'description' => 'Simple Plan - Helpdesk, Inventory & Design Management',
                 'enabled' => true,
                 'redirect_uris' => [
-                    'http://127.0.0.1:7410',
-                    'http://127.0.0.1:7400',
+                    $feUrl,
+                    $beUrl,
                 ],
-                'callback_url' => 'http://127.0.0.1:7400/api/v1/auth/sso/callback',
+                'callback_url' => "{$beUrl}/api/v1/auth/sso/callback",
                 'backchannel_url' => env('SIMPLE_PLAN_BACKCHANNEL_URL', 'http://web:7400'),
                 'secret' => 'simple_plan_secret_key',
                 'logo_url' => null,
